@@ -1,1 +1,1 @@
-# Kratos-SDK
+# Kratos SDK
